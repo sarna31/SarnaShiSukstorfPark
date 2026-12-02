@@ -45,7 +45,8 @@ Our primary audience is global development decision-makers and policy-makers, in
  - *EstimateOfElectricitySpendingLocal* An estimate of the amount of money spent on electricity in the past month (local currency).
  - *EstimateOfElectricitySpendingUSD* An estimate of the amount of money spent on electricity in the past month (local currency).
 
-**Reproducing our analysis:**
+**Reproducing our analysis:** 
+
 Step 1: Data Source
 
 Step 2: Data Wrangling
