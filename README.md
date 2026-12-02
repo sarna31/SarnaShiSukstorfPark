@@ -44,3 +44,12 @@ Our primary audience is global development decision-makers and policy-makers, in
  - *WillingToPayForConnection* Indicates whether the household is willing to pay for a new electric grid connection.
  - *EstimateOfElectricitySpendingLocal* An estimate of the amount of money spent on electricity in the past month (local currency).
  - *EstimateOfElectricitySpendingUSD* An estimate of the amount of money spent on electricity in the past month (local currency).
+
+**Reproducing our analysis:**
+Step 1: Data Source
+
+Step 2: Data Wrangling
+
+Step 3: Spatial Referencing
+
+Step 4: Presentation of Data
