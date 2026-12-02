@@ -51,10 +51,10 @@ Step 1: Data Source
 
 Step 2: Data Wrangling
 
-Step 3: Spatial Referencing /n
+Step 3: Spatial Referencing /n 
 With the data now summarized by level 1 and 2 subdivisions, we found geojson files from UC Davis's gadm database (https://geodata.ucdavis.edu/gadm/gadm3.6/) for our five countries. Then, we manually went through our subdivision datasets and changed the names to match with the names given to the subdivisions in the geojson files (removing and adding accents, spaces, hyphens, etc.). This allowed the two datasets to be merged and displayed visually both on ArcGIS and through a shiny dashboard.
 
-Step 4: Presentation of Data
+Step 4: Presentation of Data /n 
 To present our data, we used by ArcGIS and a shiny dashboard. ArcGIS required merging our subdivision data with maps of national subdivisions for our five countries in ArcGIS Pro, then uploading these data sets as feature layers to ArcGIS online. From there, we could imbed these layers into an ArcGIS Storymap: https://storymaps.arcgis.com/stories/6dd157eef9a047349dfd99d076db2a24  /n
 Next, we also created a Shiny Dashboard (Dashboard.py found in /Scripts/Python), which allows a greater level of user interactivity. 
 
