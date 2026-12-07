@@ -48,6 +48,7 @@ Our primary audience is global development decision-makers and policy-makers, in
 **Reproducing our analysis:** 
 
 Step 1: Data Source
+We searched for "MTF" data from Energy Data-World Bank Group database (https://energydata.info/organization/world-bank-grou). We found 15 results from the search, and we went through each country's link and downloaded all the raw data zip file we could find. Among the 11 countries, we selected only African Countries, and only the countries that has a large compiled dataset of the questionnaire. We eventually narrowed our sample size down to 5 countries: Kenya, Liberia, Niger, Rwanda, and Zambia.
 
 Step 2: Data Wrangling
 
