@@ -90,10 +90,8 @@ From the Linear Regression summary the R value is 0.01862, showing a very week p
 
 
 
-
+## TEST (Didn't use in final analysis)
 ## Simple Linear Regression
-
-For the NTL-LTER dataset, can we predict irradiance (light level) from depth?
 
 ```{r correlation}
 # Correlation
