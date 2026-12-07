@@ -61,4 +61,4 @@ To present our data, we used by ArcGIS and a shiny dashboard. ArcGIS required me
 Next, we also created a Shiny Dashboard (Dashboard.py found in /Scripts/Python), which allows a greater level of user interactivity. 
 
 **AI Use Statement:** /n
-ChatGPT was used to assist in the creation of the shiny dashboard, generating portions of the original code (that was then edited and changed by a human). AI was also used throughout the project to help determine the syntax of specific python and R functions as needed (instead of looking through forums or help documents). AI helped generate some commit descriptions.
+ChatGPT was used to assist in the creation of the shiny dashboard, generating portions of the original code (that was then edited and changed by a human). AI was also used throughout the project to help determine the syntax of specific python and R functions as needed (instead of looking through forums or help documents). AI also helped debug some coding errors and generated some commit descriptions.
